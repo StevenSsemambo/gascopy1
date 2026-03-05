@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@700;800&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:         #f0f4f8;
+  --bg2:        #e8edf5;
+  --surface:    #ffffff;
+  --surface2:   #f7f9fc;
+  --surface3:   #eef1f7;
+  --border:     rgba(0,0,0,0.08);
+  --border2:    rgba(0,0,0,0.14);
+  --text-1:     #0f1623;
+  --text-2:     #3d4f6b;
+  --text-3:     #7a8faa;
+  --green:      #00b87a;
+  --green-dim:  rgba(0,184,122,0.10);
+  --green-glow: rgba(0,184,122,0.20);
+  --amber:      #e07b00;
+  --amber-dim:  rgba(224,123,0,0.10);
+  --red:        #e0284a;
+  --red-dim:    rgba(224,40,74,0.10);
+  --red-glow:   rgba(224,40,74,0.22);
+  --blue:       #2563eb;
+  --blue-dim:   rgba(37,99,235,0.10);
+  --font-body:  'Space Grotesk', sans-serif;
+  --font-mono:  'JetBrains Mono', monospace;
+  --font-disp:  'Syne', sans-serif;
+  --r:          14px;
+  --r-sm:       9px;
+  --shadow:     0 1px 4px rgba(0,0,0,0.06), 0 4px 16px rgba(0,0,0,0.05);
+  --shadow-lg:  0 4px 24px rgba(0,0,0,0.10);
+}
+
+html, body, #root {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text-1);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 4px; }
+
+button { font-family: inherit; cursor: pointer; border: none; background: none; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes pulseRed {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(224,40,74,0.4); }
+  50%       { box-shadow: 0 0 0 10px rgba(224,40,74,0); }
+}
+@keyframes pulseGreen {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(0,184,122,0.3); }
+  50%       { box-shadow: 0 0 0 8px rgba(0,184,122,0); }
+}
+@keyframes shimmer {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.6; }
+}
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-12px) scale(0.97); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes modalIn {
+  from { opacity: 0; transform: scale(0.94) translateY(20px); }
+  to   { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+.fade-up { animation: fadeUp 0.35s ease both; }
